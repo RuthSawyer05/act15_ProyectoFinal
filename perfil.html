@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfil de Usuario | Hamsters cutes</title>
+    <meta name="author" content="Ruth Y Alejandro" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <div class="container-fluid pt-3">
+        <div class="row align-items-center">
+          <div class="col-4 col-md-3 d-flex align-items-center gap-2 flex-wrap">
+            <button class="btn boton-circulo" type="button" aria-label="Menú">
+              <i class="bi bi-list fs-4"></i>
+            </button>
+            <a
+              id="linkPerfilUsuario"
+              class="btn boton-circulo"
+              href="perfil.html"
+              aria-label="Perfil de usuario"
+            >
+              <i class="bi bi-person fs-4"></i>
+            </a>
+            <a
+              id="infoPerfil"
+              href="perfil.html"
+              class="badge boton-gris text-decoration-none px-3 py-2"
+            >
+              Cargando...
+            </a>
+            <button
+              type="button"
+              class="btn btn-sm boton-gris btn-cerrar-sesion d-none"
+              onclick="cerrarSesion()"
+            >
+              Cerrar sesión
+            </button>
+          </div>
+          <div class="col-8 col-md-6 text-center">
+            <a href="index.html" aria-label="Inicio del foro">
+              <img
+                class="logo"
+                src="images/logoHamster.jpeg"
+                alt="Logo Hamsters"
+              />
+            </a>
+          </div>
+          <div class="col-12 col-md-3 mt-md-0 mt-3">
+            <div class="input-group">
+              <span class="input-group-text"><i class="bi bi-search"></i></span>
+              <input
+                type="search"
+                class="form-control"
+                aria-label="Buscar en el foro"
+                placeholder="Buscar en el foro (jaulas, dieta...)"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <nav class="container-fluid mt-4" aria-label="Navegación principal">
+      <ul class="nav nav-pills justify-content-center gap-2">
+        <li class="nav-item">
+          <a class="nav-link enlace-menu" href="index.html">Foro</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link enlace-menu" href="guias.html">Guías de Cuidado</a>
+        </li>
+        <li class="nav-item solo-publicador d-none">
+          <a class="nav-link enlace-menu" href="publicaciones.html"
+            >Crea una publicación</a
+          >
+        </li>
+      </ul>
+    </nav>
+
+    <main>
+      <div class="container-fluid mt-4">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 mb-3">
+            <section class="caja-gris bloque p-4">
+              <div class="text-center mb-4">
+                <i class="bi bi-person-circle fs-1"></i>
+                <h1 class="fs-4 mt-2 mb-1">Perfil de Usuario</h1>
+                <span id="perfilRol" class="badge boton-gris">sin rol</span>
+              </div>
+
+              <div class="caja-oscura p-3 mb-3">
+                <small class="d-block fw-bold">Usuario</small>
+                <span id="perfilUsername">Cargando...</span>
+              </div>
+
+              <div class="caja-oscura p-3 mb-3">
+                <small class="d-block fw-bold">Correo electrónico</small>
+                <span id="perfilEmail">Cargando...</span>
+              </div>
+
+              <div class="caja-oscura p-3 mb-4">
+                <small class="d-block fw-bold">Último acceso</small>
+                <span id="perfilAcceso">-</span>
+              </div>
+
+              <div class="d-flex flex-column flex-sm-row gap-2">
+                <a class="btn boton-gris w-100 py-2" href="index.html">
+                  Volver al foro
+                </a>
+                <a
+                  class="btn boton-gris w-100 py-2 solo-publicador d-none"
+                  href="publicaciones.html"
+                >
+                  Crear publicación
+                </a>
+                <a class="btn boton-gris w-100 py-2" href="inicioSesion.html">
+                  Cambiar cuenta
+                </a>
+                <button
+                  type="button"
+                  class="btn boton-gris w-100 py-2 btn-cerrar-sesion d-none"
+                  onclick="cerrarSesion()"
+                >
+                  Cerrar sesión
+                </button>
+              </div>
+            </section>
+          </div>
+
+          <aside class="col-lg-3 mb-3">
+            <div class="caja-gris lateral p-4">
+              <h2 class="fs-5 mb-3">Tu cuenta en el foro</h2>
+              <ul class="list-unstyled small mb-0">
+                <li class="mb-3 pb-2 border-bottom">
+                  <strong>Rol Publicador:</strong> Puede redactar, publicar y
+                  ver publicaciones en el foro.
+                </li>
+                <li>
+                  <strong>Rol Cuidador:</strong> Puede explorar guías y ver las
+                  publicaciones en modo de solo lectura.
+                </li>
+              </ul>
+            </div>
+          </aside>
+
+          <section
+            id="seccionPublicacionesCuidador"
+            class="col-lg-10 mt-2 mb-3 d-none"
+          >
+            <div class="caja-gris bloque p-4">
+              <div
+                class="d-flex justify-content-between align-items-center mb-3"
+              >
+                <h2 class="fs-5 mb-0">Publicaciones del Foro</h2>
+              </div>
+              <div id="listaPublicacionesCuidador" class="row g-3"></div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="text-center py-3 mt-4">
+      <p class="mb-0">
+        Ruth Lopez y Alejandro Flores · Foro de Cuidado de Hámsters
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

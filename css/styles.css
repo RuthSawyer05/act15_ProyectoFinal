@@ -1,0 +1,301 @@
+:root {
+  --fondo-pagina: #f4f1ea;
+  --fondo-tarjeta: #ffffff;
+  --fondo-crema: #ede8df;
+  --fondo-beis: #e2dbd0;
+  --fondo-oscuro: #24211e;
+  --negro-suave: #181614;
+  --texto-principal: #1e1b18;
+  --texto-apagado: #5a544d;
+  --texto-claro: #f7f5f0;
+  --marron-suave: #8a6d52;
+  --marron-fuerte: #594432;
+  --borde-neutro: #d4cdc2;
+  --sombra-caja: 0 4px 14px rgba(24, 22, 20, 0.06);
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--fondo-pagina) !important;
+  color: var(--texto-principal) !important;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a {
+  color: var(--marron-fuerte);
+}
+
+a:hover {
+  color: var(--negro-suave);
+}
+
+/* Logos e imágenes */
+.logo {
+  max-height: 92px;
+  width: auto;
+  border-radius: 14px;
+  border: 1px solid var(--borde-neutro);
+  box-shadow: var(--sombra-caja);
+}
+
+.logo-chico {
+  max-height: 54px;
+  width: auto;
+  border-radius: 10px;
+  border: 1px solid var(--borde-neutro);
+}
+
+.imagen-juego {
+  width: 110px;
+  height: 110px;
+  border: 3px solid var(--marron-suave) !important;
+  box-shadow: var(--sombra-caja);
+}
+
+/* Navegación y botones */
+.navbar {
+  background-color: var(--fondo-tarjeta) !important;
+  border-bottom: 1px solid var(--borde-neutro);
+  box-shadow: var(--sombra-caja);
+}
+
+footer {
+  background-color: var(--fondo-beis);
+  color: var(--texto-principal) !important;
+  border-top: 1px solid var(--borde-neutro);
+}
+
+.enlace-menu {
+  background-color: var(--fondo-crema);
+  color: var(--texto-principal) !important;
+  border: 1px solid var(--borde-neutro);
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  font-weight: 600;
+}
+
+.enlace-menu:hover {
+  background-color: var(--fondo-beis);
+  border-color: var(--marron-suave);
+}
+
+.enlace-activo {
+  background-color: var(--fondo-oscuro) !important;
+  color: var(--texto-claro) !important;
+  border-color: var(--fondo-oscuro) !important;
+}
+
+.boton-gris {
+  background-color: var(--fondo-beis) !important;
+  color: var(--texto-principal) !important;
+  border: 1px solid var(--marron-suave) !important;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.boton-gris:hover {
+  background-color: var(--fondo-oscuro) !important;
+  color: var(--texto-claro) !important;
+  border-color: var(--fondo-oscuro) !important;
+}
+
+.boton-circulo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50% !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--fondo-crema) !important;
+  color: var(--texto-principal) !important;
+  border: 1px solid var(--borde-neutro) !important;
+}
+
+.boton-circulo:hover {
+  background-color: var(--fondo-beis) !important;
+  border-color: var(--marron-suave) !important;
+}
+
+.boton-soporte {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1030;
+  background-color: var(--fondo-oscuro) !important;
+  color: var(--texto-claro) !important;
+}
+
+/* Cajas, paneles y campos */
+.caja-gris,
+.cuadro-gris {
+  background-color: var(--fondo-tarjeta) !important;
+  color: var(--texto-principal) !important;
+  border: 1px solid var(--borde-neutro);
+  border-radius: 14px;
+  box-shadow: var(--sombra-caja);
+}
+
+.caja-gris.barra {
+  min-height: 52px;
+  background-color: var(--fondo-crema) !important;
+}
+
+.caja-oscura,
+.caja-negra,
+.campo-oscuro {
+  background-color: var(--fondo-crema) !important;
+  color: var(--texto-principal) !important;
+  border: 1px solid var(--borde-neutro) !important;
+  border-radius: 10px;
+}
+
+.form-control,
+.form-select,
+textarea {
+  background-color: var(--fondo-tarjeta);
+  color: var(--texto-principal) !important;
+  border-color: var(--borde-neutro);
+}
+
+.form-control::placeholder,
+textarea::placeholder {
+  color: var(--texto-apagado);
+  opacity: 0.9;
+}
+
+.card {
+  background-color: var(--fondo-tarjeta) !important;
+  color: var(--texto-principal) !important;
+  border: 1px solid var(--borde-neutro) !important;
+  border-radius: 12px;
+  box-shadow: var(--sombra-caja);
+}
+
+/* Layout de crear publicación */
+.todo {
+  display: flex;
+  min-height: 75vh;
+  gap: 1.25rem;
+  padding: 1.25rem;
+}
+
+.lado-izq {
+  width: 260px;
+  flex-shrink: 0;
+  background-color: var(--fondo-tarjeta);
+  border: 1px solid var(--borde-neutro);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: var(--sombra-caja);
+  align-self: flex-start;
+}
+
+.logo-neon {
+  font-weight: 800;
+  font-size: 1.15rem;
+  text-align: center;
+  color: var(--negro-suave);
+  margin-bottom: 0.5rem;
+}
+
+.nombre-juego {
+  text-align: center;
+  background-color: var(--fondo-beis);
+  color: var(--texto-principal);
+  border: 1px solid var(--borde-neutro);
+  border-radius: 10px;
+  padding: 0.45rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.menu-chido {
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.el-centro {
+  flex: 1;
+  min-width: 0;
+}
+
+.cuadro-gris {
+  padding: 1.5rem;
+}
+
+.opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.opciones button {
+  background-color: var(--fondo-crema);
+  color: var(--texto-principal);
+  border: 1px solid var(--borde-neutro);
+  border-radius: 999px;
+  padding: 0.4rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.opciones button:hover {
+  background-color: var(--fondo-beis);
+  border-color: var(--marron-suave);
+}
+
+.opciones button.enlace-activo {
+  background-color: var(--fondo-oscuro);
+  color: var(--texto-claro);
+  border-color: var(--fondo-oscuro);
+}
+
+.zona-texto {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.zona-texto textarea {
+  width: 100%;
+  min-height: 130px;
+  background-color: var(--fondo-crema);
+  border: 1px solid var(--borde-neutro);
+  border-radius: 12px;
+  padding: 0.85rem;
+  resize: vertical;
+}
+
+.zona-texto button {
+  background-color: var(--fondo-beis);
+  color: var(--texto-principal);
+  border: 1px solid var(--marron-suave);
+  border-radius: 10px;
+  padding: 0.5rem 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.zona-texto button:hover {
+  background-color: var(--fondo-oscuro);
+  color: var(--texto-claro);
+}
+
+@media (max-width: 768px) {
+  .todo {
+    flex-direction: column;
+    padding: 0.75rem;
+  }
+
+  .lado-izq {
+    width: 100%;
+  }
+
+  .cuadro-gris {
+    padding: 1.1rem;
+  }
+}

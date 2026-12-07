@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guía de Hamsters</title>
+    <meta name="author" content="Ruth Lopez y Alejandro Flores" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+
+  <body>
+    <div class="container-fluid py-3">
+      <div class="row">
+        <aside class="col-md-3 col-lg-2 mb-3">
+          <div class="text-center mb-2">
+            <a href="index.html" aria-label="Inicio del foro">
+              <img
+                class="logo-chico"
+                src="images/logoHamster.jpeg"
+                alt="Logo Hamsters"
+              />
+            </a>
+          </div>
+
+          <div class="caja-gris text-center py-2 mb-3">
+            <span class="fw-bold">Hámster Sirio</span>
+          </div>
+
+          <div class="d-flex justify-content-center mb-3">
+            <img
+              class="imagen-juego rounded-circle object-fit-cover"
+              src="images/chiltepin.jpeg"
+              alt="Hámster Sirio"
+            />
+          </div>
+
+          <nav class="caja-gris p-3" aria-label="Navegación de la guía">
+            <p class="text-center small fw-bold mb-2">Navegación</p>
+            <div class="caja-oscura mb-3 p-2 small">
+              <ul class="list-unstyled mb-0">
+                <li class="mb-1">
+                  <a href="#resumen" class="text-decoration-none"
+                    >• Resumen general</a
+                  >
+                </li>
+                <li class="mb-1">
+                  <a href="#habitat" class="text-decoration-none"
+                    >• Hábitat y jaula</a
+                  >
+                </li>
+                <li>
+                  <a href="#hilos" class="text-decoration-none"
+                    >• Temas del foro</a
+                  >
+                </li>
+              </ul>
+            </div>
+
+            <p class="text-center small fw-bold mb-2">Acceso Rápido</p>
+            <div class="caja-oscura p-2 small">
+              <ul class="list-unstyled mb-0">
+                <li class="mb-1">
+                  <a href="index.html" class="text-decoration-none"
+                    >• Inicio del foro</a
+                  >
+                </li>
+                <li class="mb-1">
+                  <a href="perfil.html" class="text-decoration-none"
+                    >• Mi perfil</a
+                  >
+                </li>
+                <li class="mb-1 solo-publicador d-none">
+                  <a href="publicaciones.html" class="text-decoration-none"
+                    >• Crear publicación</a
+                  >
+                </li>
+                <li>
+                  <a href="inicioSesion.html" class="text-decoration-none"
+                    >• Mi cuenta</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </aside>
+
+        <main class="col-md-9 col-lg-10">
+          <div class="row align-items-center mb-3">
+            <div class="col-7 col-md-8">
+              <div class="input-group caja-gris">
+                <span class="input-group-text bg-transparent border-0">
+                  <i class="bi bi-search"></i>
+                </span>
+                <input
+                  type="search"
+                  class="form-control bg-transparent border-0"
+                  aria-label="Buscar guías o temas de hámsters"
+                  placeholder="Buscar guías o temas de hámsters..."
+                />
+              </div>
+            </div>
+            <div
+              class="col-5 col-md-4 text-end d-flex justify-content-end align-items-center gap-2 flex-wrap"
+            >
+              <a
+                id="infoPerfil"
+                href="perfil.html"
+                class="badge boton-gris text-decoration-none px-3 py-2"
+              >
+                Iniciar sesión
+              </a>
+              <button
+                type="button"
+                class="btn btn-sm boton-gris btn-cerrar-sesion d-none"
+                onclick="cerrarSesion()"
+              >
+                Cerrar sesión
+              </button>
+              <a
+                id="linkPerfilUsuario"
+                class="btn boton-circulo"
+                href="perfil.html"
+                aria-label="Perfil de usuario"
+              >
+                <i class="bi bi-person fs-4"></i>
+              </a>
+            </div>
+          </div>
+
+          <section class="caja-gris p-4 mb-3">
+            <h1 id="resumen" class="fs-3 mb-3">
+              Guía Principal: Hámster Sirio
+            </h1>
+            <div id="habitat" class="caja-negra mb-4 p-3">
+              <p class="mb-2">
+                El <strong>hámster sirio</strong> (o dorado) es solitario por
+                naturaleza y requiere un espacio amplio sin divisiones ni
+                compañeros de jaula.
+              </p>
+              <ul class="small mb-0">
+                <li>
+                  <strong>Rueda:</strong> Mínimo 28–30 cm de diámetro para
+                  proteger su espalda.
+                </li>
+                <li>
+                  <strong>Sustrato:</strong> Al menos 15–20 cm de profundidad
+                  para excavar túneles.
+                </li>
+                <li>
+                  <strong>Actividad:</strong> Crepuscular y nocturno; despierta
+                  principalmente al atardecer y de noche.
+                </li>
+              </ul>
+            </div>
+
+            <h2 id="hilos" class="fs-4 mb-3">Debates y Cuidados Destacados</h2>
+            <div class="caja-negra contenido p-3">
+              <div class="mb-3 pb-2 border-bottom">
+                <h3 class="fs-6 fw-bold mb-1">
+                  ¿Cómo adaptar un contenedor grande como hábitat económico?
+                </h3>
+                <p class="small mb-0">
+                  Ventilación con malla, altura libre y distribución de
+                  escondites · 15 respuestas
+                </p>
+              </div>
+              <div>
+                <h3 class="fs-6 fw-bold mb-1">
+                  Rutina de domesticación sin estresarlo
+                </h3>
+                <p class="small mb-0">
+                  Primeros días de adaptación, premios pequeños y manejo suave ·
+                  9 respuestas
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <section
+            id="seccionPublicacionesCuidador"
+            class="caja-gris p-4 d-none"
+          >
+            <div
+              class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3"
+            >
+              <h2 class="fs-5 mb-0">Publicaciones del Foro</h2>
+              <a
+                class="btn btn-sm boton-gris solo-publicador d-none"
+                href="publicaciones.html"
+              >
+                <i class="bi bi-plus-lg me-1"></i>Nueva publicación
+              </a>
+            </div>
+            <div id="listaPublicacionesCuidador" class="row g-3"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <footer class="text-center py-3 mt-4">
+      <p class="mb-0">
+        Ruth Lopez y Alejandro Flores · Foro de Cuidado de Hámsters
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
